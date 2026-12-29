@@ -1,4 +1,4 @@
-<a href="https://portfolio-showreel-page.vercel.app"><img src="assets/banner.png" alt="Santiago Casal. I build the email, CRM and automation systems behind revenue." width="100%"></a>
+<a href="https://portfolio-showreel-page.vercel.app"><img src="assets/banner.png" alt="Santiago Casal. I build the systems behind revenue: email, CRM, automation." width="100%"></a>
 
 Málaga, Spain · open to remote · [See my work](https://portfolio-showreel-page.vercel.app) · [A few things I've built](https://santiago-casal-portfolio.vercel.app)
 
